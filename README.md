@@ -6,43 +6,34 @@ ClinicOS is a full-stack web application designed to organize therapy operations
 
 > **Portfolio note:** ClinicOS is presented as a software project demonstrating full-stack architecture, authentication, RBAC, database design, and healthcare-style workflow management. It is not a medical device or clinical system.
 
-## 🚀 Quick Links
+## Quick Links
 
 - **Source Code:** https://github.com/AliShah1029384756/ClinicOS
 - **Live Demo:** No public deployment currently listed; run locally using the setup below.
+- **Case Study:** https://alishah1029384756.github.io/AliShah1029384756/projects/clinicos.html
 
-## ✨ Key Features
+## Key Features
 
-- 👤 Patient and therapist workflow management
-- 📅 Therapy session scheduling and status tracking
-- 📝 Treatment plan creation and progress updates
-- 📊 Progress tracking and dashboard-oriented analytics
-- 🔐 JWT authentication and role-based access control
-- 👥 Role-aware workflows for therapists, administrators, caregivers, and patients
-- 📱 Responsive React interface
-- 🌙 Dark-theme support
-- 🔌 RESTful backend API
+- Patient and therapist workflow management
+- Therapy session scheduling and status tracking
+- Treatment plan creation and progress updates
+- Progress tracking and dashboard-oriented analytics
+- JWT authentication and role-based access control
+- Role-aware workflows for therapists, administrators, caregivers, and patients
+- Responsive React interface with dark-theme support
+- RESTful backend API
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Frontend
 
-- React 18
-- Vite
-- React Router
-- Context API
-- CSS3 / CSS custom properties
+- React 18 · Vite · React Router · Context API · CSS3 / CSS custom properties
 
 ### Backend
 
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- JWT authentication
-- Role-based authorization
+- Node.js · Express.js · MongoDB · Mongoose · JWT authentication · Role-based authorization
 
-## 🏗️ Architecture
+## Architecture
 
 ```text
 React + Vite Frontend
@@ -61,7 +52,7 @@ Node.js + Express Backend
 MongoDB + Mongoose
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 ClinicOS/
@@ -83,7 +74,7 @@ ClinicOS/
 └── README.md
 ```
 
-## 🔌 Core API Areas
+## Core API Areas
 
 The backend is organized around REST endpoints for:
 
@@ -94,7 +85,7 @@ The backend is organized around REST endpoints for:
 
 See [`API_DOCUMENTATION.md`](API_DOCUMENTATION.md) for the detailed API reference.
 
-## 🔐 Authentication & Security
+## Authentication & Security
 
 ClinicOS uses JWT-based authentication and role-aware authorization middleware.
 
@@ -110,7 +101,7 @@ For deployment, configure:
 - Appropriate authentication rate limiting
 - Safe application logging
 
-## ⚙️ Local Setup
+## Local Setup
 
 ### Prerequisites
 
@@ -140,11 +131,7 @@ Copy `.env.example` to `.env` and update the values for your local environment.
 npm start
 ```
 
-Default backend port:
-
-```text
-http://localhost:5000
-```
+Default backend port: `http://localhost:5000`
 
 ### 4. Start the frontend
 
@@ -156,13 +143,9 @@ npm install
 npm run dev
 ```
 
-Default Vite development URL:
+Default Vite development URL: `http://localhost:5173`
 
-```text
-http://localhost:5173
-```
-
-## 📚 Documentation
+## Documentation
 
 Additional project documentation is available in the repository:
 
@@ -172,7 +155,7 @@ Additional project documentation is available in the repository:
 - [`CLINICOS_COMPLETION_REPORT.md`](CLINICOS_COMPLETION_REPORT.md) — implementation report
 - [`CHANGELOG.md`](CHANGELOG.md) — project changes
 
-## 🧪 Project Scope
+## Project Scope
 
 ClinicOS demonstrates practical implementation of:
 
@@ -185,16 +168,12 @@ ClinicOS demonstrates practical implementation of:
 - Healthcare-style workflow modelling
 - Responsive UI and theme support
 
-## ⚠️ Scope & Disclaimer
+## Scope & Disclaimer
 
 ClinicOS is an academic/software engineering project. It should not be represented as a clinically validated medical system, and the project documentation should not be interpreted as evidence of clinical certification or production healthcare deployment.
 
-## 📌 Project Status
+## Project Status
 
 **Portfolio / academic project — source code available for review and local execution.**
 
 For implementation details, see the completion report and supporting documentation in this repository.
-
----
-
-⭐ If you find the project useful, consider starring the repository.
