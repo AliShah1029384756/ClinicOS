@@ -6,6 +6,8 @@ ClinicOS is a full-stack web application designed to organize therapy operations
 
 > **Portfolio note:** ClinicOS is presented as a software project demonstrating full-stack architecture, authentication, RBAC, database design, and healthcare-style workflow management. It is not a medical device or clinical system.
 
+**Project maintainer:** [Syed Muhammad Ali Naqvi](https://github.com/AliShah1029384756), **FAST-NUCES BSCS graduate (2022–2026)**. ClinicOS is part of my healthcare software portfolio. See the [ClinicOS case study](https://alishah1029384756.github.io/AliShah1029384756/projects/clinicos.html) and [professional portfolio](https://alishah1029384756.github.io/AliShah1029384756/).
+
 ## Quick Links
 
 - **Source Code:** https://github.com/AliShah1029384756/ClinicOS
