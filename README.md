@@ -1,5 +1,8 @@
 # ClinicOS
 
+> **Browser preview:** [ClinicOS therapy-operations preview](https://alishah1029384756.github.io/AliShah1029384756/demos/#clinic) — standalone sample-data preview; not connected to the original backend.
+
+
 ### Therapy Operations Platform for Autism-Care Workflows
 
 ClinicOS is a full-stack web application designed to organize therapy operations around **patients, therapy sessions, treatment plans, therapist workflows, and progress tracking**.
