@@ -182,3 +182,10 @@ ClinicOS is an academic/software engineering project. It should not be represent
 **Portfolio / academic project — source code available for review and local execution.**
 
 For implementation details, see the completion report and supporting documentation in this repository.
+
+## Portfolio Links
+
+- **Interactive demo:** https://alishah1029384756.github.io/AliShah1029384756/demos/clinicos/ — standalone browser preview; see its page for scope and simulation disclosures.
+- **Case study:** https://alishah1029384756.github.io/AliShah1029384756/projects/clinicos.html
+- **Portfolio projects page:** https://alishah1029384756.github.io/AliShah1029384756/projects.html
+- **All project demos:** https://alishah1029384756.github.io/AliShah1029384756/demos/
