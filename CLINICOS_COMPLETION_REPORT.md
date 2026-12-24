@@ -433,8 +433,8 @@ Process:
 node server.js (or npm start) → Listen on PORT
 
 Environment Variables:
-MONGODB_URI=mongodb+srv://...
-JWT_SECRET=<secret_key>
+MONGODB_URI=mongodb://127.0.0.1:27017/clinicos  # local example only; see backend/.env.example
+JWT_SECRET=<generate-a-random-local-secret>
 PORT=5000
 NODE_ENV=production
 CORS_ORIGIN=https://clinicos.app
@@ -525,7 +525,7 @@ npm run dev
 ### Access Application
 - **Frontend**: http://localhost:5173
 - **API**: http://localhost:5000/api
-- **Demo**: therapist@clinic.com / demo@123
+- **Demo access:** No demo account is published; the current route tree does not implement login/signup.
 
 ---
 
@@ -598,7 +598,7 @@ npm run dev
 
 ### Demo Credentials
 - **Email**: therapist@clinic.com
-- **Password**: demo@123
+- **Password:** Not applicable; no demo login is configured.
 
 ### API Base URL
 - **Development**: http://localhost:5000/api
