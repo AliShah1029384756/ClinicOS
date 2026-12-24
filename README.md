@@ -203,3 +203,8 @@ The Vite development server defaults to http://localhost:5173. A successful fron
 ## Scope and disclaimer
 
 ClinicOS is an academic/software-engineering project demonstrating healthcare-style workflow modelling. It is not clinically validated, not a medical device, and not evidence of clinical certification or production healthcare deployment.
+
+
+## Security note — 24 December 2026
+
+A previously published completion report contained a database URI and demo account details. Those values have been removed from the current report. If the URI was ever valid, rotate/revoke its database credential; older Git commits may still contain it. The current backend reads `MONGODB_URI` from the environment. The repository does not currently provide a verified demo login or production authentication system. Do not use real patient/child data or production clinical workflows.
