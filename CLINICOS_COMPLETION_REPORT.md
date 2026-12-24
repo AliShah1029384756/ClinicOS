@@ -597,7 +597,7 @@ npm run dev
 - Troubleshooting section for common issues
 
 ### Demo Credentials
-- **Email**: therapist@clinic.com
+- **Email**: Not applicable; no demo login is configured.
 - **Password:** Not applicable; no demo login is configured.
 
 ### API Base URL
